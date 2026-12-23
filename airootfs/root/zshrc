@@ -5,6 +5,7 @@ setopt SHARE_HISTORY
 setopt HIST_IGNORE_ALL_DUPS
 
 alias hx='helix'
+alias lsa='ls -lah'
 
 eval "$(starship init zsh)"
 
